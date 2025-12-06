@@ -1,0 +1,8 @@
+```python
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+random_name = random.choice(names)
+
+print(f"Randomly selected name: {random_name}")
+```
